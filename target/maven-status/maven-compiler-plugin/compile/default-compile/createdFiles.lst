@@ -1,0 +1,4 @@
+com\example\webchatserver\ChatRoom.class
+com\example\webchatserver\ChatServer.class
+com\example\webchatserver\ChatServlet.class
+com\example\webchatserver\MasterList.class
